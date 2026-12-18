@@ -1,0 +1,23 @@
+# Kotlin / Gradle
+backend/.gradle/
+backend/.kotlin/
+backend/build/
+backend/out/
+backend/bin/
+backend/**/*.db
+backend/**/*.db-shm
+backend/**/*.db-wal
+!backend/gradle/wrapper/gradle-wrapper.jar
+
+# Node
+frontend/node_modules/
+frontend/coverage/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db

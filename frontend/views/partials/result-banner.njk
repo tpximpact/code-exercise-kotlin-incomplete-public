@@ -1,0 +1,13 @@
+{% from "govuk/components/notification-banner/macro.njk" import govukNotificationBanner %}
+
+{% macro resultBanner(result) %}
+  {% set html %}
+    <h3 class="govuk-notification-banner__heading">Your short URL</h3>
+    <p class="govuk-body">
+      <a id="short-url" href="{{ result.shortUrl }}" class="govuk-notification-banner__link" target="_blank" rel="noopener noreferrer">{{ result.shortUrl }}</a>
+    </p>
+    <button type="button" class="govuk-button govuk-button--secondary govuk-!-margin-bottom-0" data-copy-target="short-url" hidden>Copy</button>
+  {% endset %}
+
+  {{ govukNotificationBanner({ type: "success", html: html }) }}
+{% endmacro %}
